@@ -1,2 +1,24 @@
-pandas
-plotly
+# --- STREAMLIT UI ---
+streamlit
+
+# --- AUDIO / MICRO ---
+SpeechRecognition
+pyaudio
+soundfile
+pydub
+librosa
+
+# --- IA & TRANSFORMERS ---
+transformers
+torch
+
+# --- HUGGINGFACE ---
+huggingface_hub
+requests
+
+# --- IMAGE ---
+Pillow
+
+# --- MATH / UTILS ---
+numpy
+scipy
